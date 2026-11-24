@@ -1,0 +1,25 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.secrets/
+.vscode/settings.json
+
+# Temporary and generated files
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+
+# Editors and caches
+.idea/
+.copilot/
+node_modules/
+.cache/
+dist/
+build/
+
+# Do not ignore raw/ or wiki/: sources and knowledge remain tracked
