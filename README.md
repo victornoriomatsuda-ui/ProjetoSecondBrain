@@ -34,6 +34,8 @@ O agente deve seguir [AGENTS.md](AGENTS.md). Detalhes estão em:
 - [wiki/_meta/conventions.md](wiki/_meta/conventions.md)
 - [wiki/_meta/maintenance.md](wiki/_meta/maintenance.md)
 
+As regras adicionais do Copilot estão em [.github/instructions/victorbrain.instructions.md](.github/instructions/victorbrain.instructions.md). O prompt reutilizável de ingestão está em [.github/prompts/ingerir-fonte.prompt.md](.github/prompts/ingerir-fonte.prompt.md).
+
 ## Workflows
 
 - **Ingerir**: integrar uma fonte delimitada sem alterar `raw/`.
