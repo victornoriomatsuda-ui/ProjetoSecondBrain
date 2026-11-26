@@ -1,18 +1,22 @@
 # Secrets and local configuration
 .env
 .env.*
+!.env.example
+!.env.*.example
 *.pem
 *.key
 *.p12
 .secrets/
-.vscode/settings.json
+.vscode/
 
 # Temporary and generated files
 *.tmp
 *.bak
+*.log
 ~$*
 .DS_Store
 Thumbs.db
+.trash/
 
 # Editors and caches
 .idea/
@@ -21,5 +25,18 @@ node_modules/
 .cache/
 dist/
 build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Obsidian local state and optional extensions
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/snippets/
+.obsidian/.trash/
 
 # Do not ignore raw/ or wiki/: sources and knowledge remain tracked

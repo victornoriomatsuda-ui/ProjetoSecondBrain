@@ -11,10 +11,14 @@
             "id": "fa054a9c7a7cdca2",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -186,12 +190,12 @@
   },
   "active": "fa054a9c7a7cdca2",
   "lastOpenFiles": [
+    "README.md",
+    "AGENTS.md",
     "wiki/index.md",
     "raw/README.md",
     "raw/assets/README.md",
-    "README.md",
     "raw/Clippings",
-    "wiki/_meta/schema.md",
-    "AGENTS.md"
+    "wiki/_meta/schema.md"
   ]
 }
