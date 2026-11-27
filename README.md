@@ -13,7 +13,8 @@ Não invente fontes ou conhecimento na wiki. A wiki começa vazia de conheciment
 
 ## Estrutura
 
-- `raw/`: fontes originais; imutáveis pelo agente.
+- `raw/`: fontes originais; conteúdo imutável pelo agente.
+- `raw/ingested/`: fontes integradas, movidas automaticamente após ingestão concluída.
 - `raw/assets/`: imagens e anexos locais associados às fontes.
 - `wiki/`: conhecimento compilado.
 - `wiki/sources/`: acompanhamento de fontes.
@@ -38,7 +39,7 @@ As regras adicionais do Copilot estão em [.github/instructions/victorbrain.inst
 
 ## Workflows
 
-- **Ingerir**: integrar uma fonte delimitada sem alterar `raw/`.
+- **Ingerir**: integrar uma fonte delimitada sem alterar seu conteúdo; ao concluir, movê-la para `raw/ingested/` e atualizar referências.
 - **Consultar**: navegar progressivamente por índices e links.
 - **Pesquisar**: usar fontes externas quando autorizado e registrá-las com rastreabilidade.
 - **Sintetizar**: comparar páginas e fontes, separando fatos, interpretações e hipóteses.

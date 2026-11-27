@@ -2,4 +2,4 @@
 
 Esta área contém ideias, princípios, métodos, modelos e termos abstratos.
 
-Nenhum conceito temático foi criado neste setup inicial.
+- [Idempotência](idempotencia.md) — efeito de repetir uma operação sem alterar o estado além da primeira execução.
